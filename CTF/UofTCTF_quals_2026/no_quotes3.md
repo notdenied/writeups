@@ -46,6 +46,6 @@ username: {{[] | attr(dict(__class__=1) | list | first) | attr(dict(__base__=1) 
 ```
 
 This one will execute the command passed via `request.args.get('cmd')`.
-The final exploit may be found here: [here](CTF/UofTCTF_quals_2026/sources/no-quotes-3/exploit.py). It is also well readable (unlike the payload above), so feel free to read it and experiment yourself.
+The final exploit may be found here: [here](sources/no-quotes-3/exploit.py). It is also well readable (unlike the payload above), so feel free to read it and experiment yourself.
 
 That's all for now. Thanks for reading, and I hope it was interesting! ^~^
