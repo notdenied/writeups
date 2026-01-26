@@ -4,7 +4,7 @@ Hi! <3
 
 This is a writeup for the first task from the `no-quotes` taskline of UofCTF Quals 2026. It wasn't hard, but it was still quite interesting to me.
 
-The first task is quite simple. All important code can be found in [app.py](CTF/UofTCTF_quals_2026/sources/no-quotes/src/app.py):
+The first task is quite simple. All important code can be found in [app.py](sources/no-quotes/src/app.py):
 
 ```python
 ...
@@ -114,6 +114,6 @@ The only remaining challenge is to construct a string in Python without quotes -
 
 Here `[42, 43]` is an array of char codes of target string, and `[].__str__().encode().__class__` is a python `bytes` built-in class.
 
-The final exploit can be found [here](CTF/UofTCTF_quals_2026/sources/no-quotes-2/exploit.py).
+The final exploit can be found [here](sources/no-quotes-2/exploit.py).
 
-Now let's move to the 'revenge' task -- [no-quotes-2](CTF/UofTCTF_quals_2026/no_quotes2.md) -- which is much more interesting.
+Now let's move to the 'revenge' task -- [no-quotes-2](no_quotes2.md) -- which is much more interesting.
