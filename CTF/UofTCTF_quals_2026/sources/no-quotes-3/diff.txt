@@ -1,0 +1,17 @@
+andrey@quake7:~/Downloads$ diff no-quotes-2/src/app.py no-quotes-3/src/app.py 
+5c5
+< 
+---
+> import hashlib
+53c53
+<     blacklist = ["'", '"']
+---
+>     blacklist = ["'", '"', "."]
+71c71
+<             error="No quotes allowed!",
+---
+>             error="No quotes or periods allowed!",
+101c101
+<     if not username == row[0] or not password == row[1]:
+---
+>     if not username == row[0] or not hashlib.sha256(password.encode()).hexdigest() == row[1]:

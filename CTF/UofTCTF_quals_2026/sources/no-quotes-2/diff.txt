@@ -1,0 +1,19 @@
+andrey@quake7:~/Downloads$ diff no-quotes/src/app.py no-quotes-2/src/app.py 
+52,53d51
+< 
+< 
+77c75
+<         "SELECT id, username FROM users "
+---
+>         "SELECT username, password FROM users "
+103,104c101,107
+< 
+<     session["user"] = row[1]
+---
+>     if not username == row[0] or not password == row[1]:
+>         return render_template(
+>             "login.html",
+>             error="Invalid credentials.",
+>             username=username,
+>         )
+>     session["user"] = row[0]
